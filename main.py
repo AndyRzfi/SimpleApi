@@ -1,7 +1,9 @@
 from fastapi import FastAPI
+from config.db import SessionDep, create_db_and_tables
 
 app = FastAPI()
 
+create_db_and_tables()
 
 todos: list[dict] = [
     {'id': 1, 'name': 'Sports', 'description': 'Go to the gym'},
